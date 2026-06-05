@@ -1,0 +1,58 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Delivery Website</title>
+
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <nav>
+        <div class="logo">City</div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/menu/">Menu</a>
+            <a href="/service/">Service</a>
+            <a href="/shop/">Shop</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+
+        <div class="left">
+
+            <h1>
+                Fastest Delivery &
+                Easy Pickup
+            </h1>
+
+            <p>
+                Fresh food delivered to your doorstep quickly and safely.
+            </p>
+
+            <a href="/menu/" class="btn">
+                Order Now
+            </a>
+
+        </div>
+
+        <div class="right">
+
+            <img src="{% static 'food delivery man.png' %}" alt="Delivery Boy">
+            
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
